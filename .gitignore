@@ -1,0 +1,23 @@
+# Raw and processed data are rebuilt by the scripts
+02_datos/crudos/
+02_datos/procesados/
+
+# Estimation outputs
+*.csv
+
+# R / Python
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Secrets
+.env
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
