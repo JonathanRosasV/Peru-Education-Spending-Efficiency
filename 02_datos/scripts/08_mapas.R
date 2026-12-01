@@ -6,7 +6,7 @@
 # alumno se multiplicó y se volvió mas parejo entre departamentos, los
 # resultados tambien mejoraron, pero la relacion entre uno y otro es
 # debil. Ese hueco entre recursos y resultados es la pregunta de la
-# tesis, y es lo que el DEA va a medir con precision.
+# investigacion, y es lo que el DEA va a medir con precision.
 #
 # Salidas en 03_analisis/figuras/:
 #   fig01_mapa_gasto.png        gasto por alumno, 2001 y 2025
@@ -59,7 +59,7 @@ NARANJA <- "#D4562F"
 TEAL    <- "#0093A0"
 GRIS    <- "#6B7280"
 
-tema_tesis <- theme_minimal(base_size = 11) +
+tema_base <- theme_minimal(base_size = 11) +
   theme(
     plot.title       = element_text(face = "bold", size = 13),
     plot.subtitle    = element_text(color = GRIS, size = 10),
@@ -115,7 +115,7 @@ fig1 <- ggplot(mapa) +
                      "Escala logarítmica común a ambos mapas."),
     caption = FUENTE
   ) +
-  tema_tesis +
+  tema_base +
   theme(axis.text = element_blank(), panel.grid = element_blank())
 
 guardar(fig1, "fig01_mapa_gasto", ancho = 9, alto = 5.5)
@@ -162,7 +162,7 @@ fig2 <- ggplot(ultimo, aes(gasto, tco)) +
     y = "Tasa de conclusión (%)",
     caption = FUENTE
   ) +
-  tema_tesis
+  tema_base
 
 guardar(fig2, "fig02_dispersion", ancho = 8, alto = 5.5)
 
@@ -192,12 +192,12 @@ fig3 <- ggplot(brechas, aes(anio)) +
     x = NULL, y = "Tasa de conclusión (%)",
     caption = FUENTE
   ) +
-  tema_tesis
+  tema_base
 
 guardar(fig3, "fig03_convergencia", ancho = 8, alto = 5)
 
 # =====================================================================
-# Figura 4. La figura que cierra el argumento de la tesis
+# Figura 4. La figura que cierra el argumento del estudio
 #
 # Se grafica, anio por anio, cuantas veces el departamento con el valor
 # mas alto supera al mas bajo, para el resultado y para el gasto.
@@ -238,7 +238,7 @@ fig4 <- ggplot(razon, aes(anio, razon, color = serie)) +
     x = NULL, y = "Razón entre el percentil 90 y el 10",
     caption = FUENTE
   ) +
-  tema_tesis +
+  tema_base +
   theme(legend.position = "top")
 
 guardar(fig4, "fig04_razon_max_min", ancho = 8, alto = 5)

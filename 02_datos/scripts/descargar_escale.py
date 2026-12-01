@@ -1,7 +1,7 @@
 """
 descargar_escale.py
 Descarga los indicadores educativos de ESCALE (modulo Tendencias) para el
-panel de la tesis.
+panel del estudio.
 
 Por que este modulo y no Magnitudes: Magnitudes solo llega hasta 2008, y el
 panel empieza en 2000. Tendencias cubre 1998-2025 repartido en dos series,
