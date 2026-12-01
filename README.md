@@ -93,7 +93,7 @@ Random seeds are fixed, so results replicate exactly.
 
 ## Status
 
-Work in progress, part of my M.Sc. thesis in Applied Statistics (Universidad Nacional de Trujillo). Results will be added when the estimation is final.
+Work in progress. Results will be added when the estimation is final.
 
 ## Author
 
